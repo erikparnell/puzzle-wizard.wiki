@@ -35,11 +35,9 @@ Puzzle Piece Class Object Attributes:
 * Edge piece yes/no
 
 
-
-
 OUTSIDE THE BOX APPROACHES:
-*Piece Area centric approach
-*Minimize unused area approach
+* Piece Area centric approach
+* Minimize unused area approach
 
 CORNER CASES:
 * Puzzle in progress
