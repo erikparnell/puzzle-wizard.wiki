@@ -48,6 +48,7 @@ Puzzle Piece Class Object Attributes:
 OUTSIDE THE BOX APPROACHES:
 * Piece Area centric approach
 * Minimize unused area approach
+* Use the box image to cross check
 
 CORNER CASES:
 * Puzzle in progress
