@@ -24,10 +24,16 @@
 * INPUTS = 
 * OUTPUTS = 
 
+## Side classifier
+### Classify the sides as edge, innie, outie, etc.
+* INPUTS = 
+* OUTPUTS = 
+
 ## Center finder
 ### Find the center coordinates of the puzzle piece
 * INPUTS =
 * OUTPUTS = 
+
 
 ***
 
