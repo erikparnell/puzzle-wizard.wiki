@@ -20,12 +20,16 @@
 * OUTPUTS = binary image for each piece
 
 ## Corner detector
-### Function1 description
+### Find the corner coordinates of the puzzle piece
 * INPUTS = 
 * OUTPUTS = 
 
 ## Center finder
-### Function2 description
+### Find the center coordinates of the puzzle piece
+* INPUTS =
+* OUTPUTS = 
+
+***
 
 Puzzle Piece Class Object Attributes:
 * Corners coordinates
